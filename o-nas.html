@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zespół NCNI | Naukowe Terapie ADHD, PTSD, Stres | Wrocław</title>
+    <meta name="description" content="Poznaj zespół NCNI Wrocław. Prof. Sebastian Kraszewski (Politechnika Wrocławska), mgr Anna Kowalska (Psychologia Kliniczna) i Karol Kiszło (Prezes Zarządu). Łączymy naukę z terapią.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        medical: { 50: '#f0f9ff', 100: '#e0f2fe', 500: '#0ea5e9', 800: '#075985', 900: '#0c4a6e' },
+                        sage: { 50: '#f6fdf8', 100: '#dcfce7', 500: '#22c55e', 600: '#16a34a', 800: '#166534' },
+                        slate: { 850: '#1e293b' }
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 40px -15px rgba(0,0,0,0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #FAFAFA; color: #1e293b; }
+        .team-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .team-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(12, 74, 110, 0.15);
+        }
+        /* Logo blend mode fix - sprawia, że białe tło logo znika na jasnym tle */
+        .logo-blend {
+            mix-blend-mode: multiply;
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <!-- NAV (Spójna) -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="block shrink-0">
+                    <!-- Dodano klasę logo-blend, aby ukryć ewentualne białe tło -->
+                    <img src="logo.png" alt="NCNI Logo" class="h-14 w-auto object-contain logo-blend" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+                    <span style="display:none" class="text-2xl font-bold text-medical-900">NCNI</span>
+                </a>
+                <div class="hidden md:block leading-tight border-l border-slate-200 pl-4">
+                    <span class="block text-medical-900 font-bold tracking-tight text-lg leading-tight">Naukowe Centrum<br>Neuroinnowacji</span>
+                </div>
+            </div>
+
+            <nav class="hidden lg:flex gap-6 text-sm font-medium text-slate-600 items-center">
+                <a href="index.html" class="hover:text-medical-900 transition-colors">Start</a>
+                <a href="o-nas.html" class="text-medical-900 font-bold">O Nas</a>
+                <a href="neuroroznorodnosc.html" class="hover:text-medical-900 transition-colors">Neuroróżnorodność</a>
+                <a href="wiedza-vr.html" class="hover:text-medical-900 transition-colors">Technologia VR</a>
+                <a href="cennik.html" class="hover:text-medical-900 transition-colors">Cennik</a>
+                <a href="#kontakt" class="hover:text-medical-900 transition-colors">Kontakt</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center gap-4">
+                <a href="https://neuroinnowacje.pl" class="px-6 py-3 bg-medical-900 text-white text-sm font-semibold rounded-full hover:bg-medical-800 transition shadow-lg transform hover:-translate-y-0.5">
+                    Umów Wizytę
+                </a>
+            </div>
+            
+            <button id="mobile-menu-btn" class="lg:hidden text-slate-700 p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 shadow-xl absolute w-full">
+            <nav class="flex flex-col p-6 gap-4">
+                <a href="index.html" class="font-medium text-slate-700">Strona Główna</a>
+                <a href="o-nas.html" class="font-bold text-medical-900">O Nas</a>
+                <a href="neuroroznorodnosc.html" class="font-medium text-slate-700">Neuroróżnorodność</a>
+                <a href="cennik.html" class="font-medium text-slate-700">Cennik</a>
+                <a href="https://neuroinnowacje.pl" class="mt-2 w-full text-center px-6 py-3 bg-medical-900 text-white font-bold rounded-lg">Rezerwacja Online</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="pt-40 pb-16 bg-gradient-to-br from-medical-50 to-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-white border border-medical-200 rounded-full mb-6 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-medical-500"></span>
+                <span class="text-xs font-bold text-medical-900 uppercase tracking-wider">Interdyscyplinarność</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6">Ludzie Nauki i Medycyny</h1>
+            <p class="text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto">
+                Nie jesteśmy kolejnym "magicznym gabinetem". NCNI to zespół łączący **akademię** (Politechnika Wrocławska), **psychologię kliniczną** oraz **inżynierię biomedyczną**.
+            </p>
+        </div>
+    </section>
+
+    <!-- ZESPÓŁ GRID -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- 1. NAUKA: Prof. Kraszewski -->
+                <div class="team-card bg-white rounded-3xl p-8 border border-slate-100 shadow-soft flex flex-col items-center text-center relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-medical-600"></div>
+                    <div class="mb-6 relative">
+                        <div class="absolute inset-0 bg-medical-100 rounded-full scale-110 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                        <img src="kraszewski.jpg" alt="Prof. Sebastian Kraszewski" class="w-40 h-40 rounded-full object-cover border-4 border-white shadow-md relative z-10" onerror="this.src='https://placehold.co/300x300/e0f2fe/0c4a6e?text=Prof.+Kraszewski'">
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-slate-900 mb-1">dr hab. inż.<br>Sebastian Kraszewski</h3>
+                    <p class="text-medical-600 font-bold text-xs tracking-wide uppercase mb-4">Dyrektor Naukowy | Prof. PWr</p>
+                    
+                    <!-- Certyfikaty -->
+                    <div class="flex flex-wrap justify-center gap-2 mb-6">
+                        <span class="px-2 py-1 bg-medical-50 text-medical-800 text-[10px] font-bold rounded border border-medical-100">EEG Biofeedback</span>
+                        <span class="px-2 py-1 bg-medical-50 text-medical-800 text-[10px] font-bold rounded border border-medical-100">Psychotraumatologia</span>
+                        <span class="px-2 py-1 bg-medical-50 text-medical-800 text-[10px] font-bold rounded border border-medical-100">Neurodiversity Coach</span>
+                    </div>
+
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Biofizyk i profesor Politechniki Wrocławskiej. Od lat bada mechanizmy funkcjonowania układu nerwowego na poziomie komórkowym. W NCNI pełni rolę "strażnika metody" – dba o to, by każda innowacja (VR, Biofeedback) miała solidne podstawy w twardej nauce. Jego obecność gwarantuje bezpieczeństwo i skuteczność procedur.
+                    </p>
+                    
+                    <div class="mt-auto pt-6 border-t border-slate-100 w-full">
+                        <span class="text-xs font-bold text-slate-400 uppercase">Obszar</span>
+                        <p class="text-slate-800 font-medium text-sm">Biofizyka, Inżynieria Biomedyczna</p>
+                    </div>
+                </div>
+
+                <!-- 2. PSYCHOLOGIA: Anna Kowalska -->
+                <div class="team-card bg-white rounded-3xl p-8 border border-slate-100 shadow-soft flex flex-col items-center text-center relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-sage-500"></div>
+                    <div class="mb-6 relative">
+                        <div class="absolute inset-0 bg-sage-100 rounded-full scale-110 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                        <img src="kowalska.jpg" alt="Anna Kowalska Psycholog" class="w-40 h-40 rounded-full object-cover border-4 border-white shadow-md relative z-10" onerror="this.src='https://placehold.co/300x300/dcfce7/166534?text=Anna+Kowalska'">
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-slate-900 mb-1">mgr Anna Kowalska</h3>
+                    <p class="text-sage-600 font-bold text-xs tracking-wide uppercase mb-6">Psycholog Kliniczny</p>
+                    
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Serce zespołu. Specjalizuje się w pracy z traumą (PTSD), lękiem i ADHD u dorosłych. W swojej praktyce łączy klasyczną terapię poznawczo-behawioralną (CBT) z nowoczesnymi narzędziami NCNI. To ona przeprowadzi Cię przez proces terapeutyczny, tłumaczy emocje i dba o Twoje bezpieczeństwo psychiczne podczas ekspozycji VR.
+                    </p>
+                    
+                    <div class="mt-auto pt-6 border-t border-slate-100 w-full">
+                        <span class="text-xs font-bold text-slate-400 uppercase">Obszar</span>
+                        <p class="text-slate-800 font-medium text-sm">Psychoterapia, Diagnostyka</p>
+                    </div>
+                </div>
+
+                <!-- 3. TECHNOLOGIA: Karol Kiszło -->
+                <div class="team-card bg-white rounded-3xl p-8 border border-slate-100 shadow-soft flex flex-col items-center text-center relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-slate-800"></div>
+                    <div class="mb-6 relative">
+                        <div class="absolute inset-0 bg-slate-100 rounded-full scale-110 opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                        <img src="kiszlo.jpg" alt="Karol Kiszło" class="w-40 h-40 rounded-full object-cover border-4 border-white shadow-md relative z-10" onerror="this.src='https://placehold.co/300x300/f1f5f9/0f172a?text=Karol+Kiszlo'">
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-slate-900 mb-1">Karol Kiszło</h3>
+                    <p class="text-slate-600 font-bold text-xs tracking-wide uppercase mb-6">Prezes Zarządu | Neurotechnologia</p>
+                    
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Wizjoner i praktyk. Odpowiada za "tłumaczenie" nauki na język technologii. Konfiguruje systemy VR, kalibruje Biofeedback i dba o to, by technologia służyła pacjentowi, a nie odwrotnie. Jego zadaniem jest stworzenie środowiska, w którym skomplikowany sprzęt staje się intuicyjnym narzędziem zdrowienia.
+                    </p>
+                    
+                    <div class="mt-auto pt-6 border-t border-slate-100 w-full">
+                        <span class="text-xs font-bold text-slate-400 uppercase">Obszar</span>
+                        <p class="text-slate-800 font-medium text-sm">Zarządzanie, Wdrożenia VR</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MISJA / WARTOŚCI -->
+    <section class="py-20 bg-medical-900 text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-3xl font-bold mb-8">Nasza Filozofia: EBM + Tech</h2>
+            <p class="text-medical-100 text-lg leading-relaxed mb-12 max-w-3xl mx-auto">
+                Wierzymy, że przyszłość zdrowia psychicznego leży na styku dyscyplin. 
+                Sama rozmowa to czasem za mało. Sama technologia to tylko gadżet. 
+                Dopiero połączenie **Empatii** (Psycholog), **Wiedzy** (Naukowiec) i **Narzędzi** (Technolog) daje przełomowe efekty.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 border border-white/10 rounded-2xl bg-white/5 backdrop-blur hover:bg-white/10 transition">
+                    <div class="text-medical-300 mb-3 text-3xl">🛡️</div>
+                    <h4 class="font-bold text-xl mb-2 text-white">Bezpieczeństwo</h4>
+                    <p class="text-sm text-medical-200">Wszystkie procedury są nadzorowane naukowo.</p>
+                </div>
+                <div class="p-6 border border-white/10 rounded-2xl bg-white/5 backdrop-blur hover:bg-white/10 transition">
+                    <div class="text-sage-300 mb-3 text-3xl">📊</div>
+                    <h4 class="font-bold text-xl mb-2 text-white">Mierzalność</h4>
+                    <p class="text-sm text-medical-200">Nie zgadujemy postępów. Widzimy je w twardych danych.</p>
+                </div>
+                <div class="p-6 border border-white/10 rounded-2xl bg-white/5 backdrop-blur hover:bg-white/10 transition">
+                    <div class="text-amber-300 mb-3 text-3xl">🤝</div>
+                    <h4 class="font-bold text-xl mb-2 text-white">Dostępność</h4>
+                    <p class="text-sm text-medical-200">Technologie kosmiczne w przystępnej formie dla pacjenta.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Decoration -->
+        <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontakt" class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <strong class="text-white block text-lg mb-4">NCNI Wrocław</strong>
+                <p>Naukowe Centrum Neuroinnowacji.</p>
+                <p class="mt-2">ul. Stefana Żeromskiego 60/5a<br>50-312 Wrocław</p>
+            </div>
+            <div>
+                <strong class="text-white block text-lg mb-4">Kontakt</strong>
+                <p>Tel: <a href="tel:+48600608333" class="text-medical-400 hover:text-white transition">+48 600 608 333</a></p>
+                <p>Email: <a href="mailto:kontakt@ncni.pl" class="text-medical-400 hover:text-white transition">kontakt@ncni.pl</a></p>
+            </div>
+            <div>
+                <strong class="text-white block text-lg mb-4">Menu</strong>
+                <ul class="space-y-2">
+                    <li><a href="index.html" class="hover:text-white transition">Start</a></li>
+                    <li><a href="cennik.html" class="hover:text-white transition">Cennik</a></li>
+                    <li><a href="neuroroznorodnosc.html" class="hover:text-white transition">Neuroróżnorodność</a></li>
+                    <li><a href="https://neuroinnowacje.pl" class="hover:text-white transition">Portal Pacjenta</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-slate-800 text-xs">
+            &copy; 2025 Naukowe Centrum Neuroinnowacji.
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
