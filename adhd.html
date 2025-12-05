@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <!-- SEO Meta Tags -->
+  <title>ADHD — podejście NCNI: VR, biofeedback EEG/HRV, rytuały pracy | NCNI Wrocław</title>
+  <meta name="description" content="ADHD w NCNI: regulacja uwagi, impulsów i napięcia. Zintegrowane protokoły VR, biofeedback EEG/HRV, oddech, higiena bodców i rytuały pracy głębokiej. Wrocław & online." />
+  <link rel="canonical" href="https://ncni.pl/adhd.html" />
+  <meta name="robots" content="index,follow" />
+  
+  <!-- Favicons -->
+  <link rel="icon" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  
+  <!-- Open Graph -->
+  <meta name="theme-color" content="#0b1120" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="ADHD — podejście NCNI: VR, biofeedback EEG/HRV" />
+  <meta property="og:description" content="Zintegrowane wsparcie ADHD: VR, biofeedback, oddech, higiena bodców i rytuały pracy." />
+  <meta property="og:url" content="https://ncni.pl/adhd.html" />
+  <meta property="og:image" content="https://ncni.pl/og-image.jpg" />
+  <meta property="og:site_name" content="Naukowe Centrum Neuroinnowacji (NCNI)" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "ADHD — podejście NCNI: VR, biofeedback EEG/HRV, rytuały pracy",
+    "author": { "@type": "Organization", "name": "Naukowe Centrum Neuroinnowacji (NCNI)" },
+    "reviewedBy": { "@type": "Person", "name": "dr hab. inż. Sebastian Kraszewski, prof. PWr" },
+    "about": {
+      "@type": "MedicalCondition",
+      "name": "ADHD",
+      "alternateName": "Attention-Deficit/Hyperactivity Disorder"
+    },
+    "publisher": { "@type": "Organization", "name": "NCNI", "url": "https://ncni.pl" },
+    "datePublished": "2025-12-05",
+    "dateModified": "2025-12-05",
+    "mainEntityOfPage": {"@type":"WebPage","@id":"https://ncni.pl/adhd.html"}
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-main: #0A0F1F;
+      --bg-section: #101727;
+      --bg-card: rgba(22,29,47,.6);
+      --accent: #7aa2ff;
+      --accent-soft: rgba(122,162,255,.18);
+      --gold: #facc15;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border-subtle: rgba(255,255,255,.1);
+      --shadow-soft: 0 10px 30px rgba(0,0,0,.2);
+      --radius-xl: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { opacity: 0.9; }
+    
+    .page {
+      min-height: 100vh;
+      padding: 32px 16px 48px;
+    }
+    
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.98));
+      border-radius: 32px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: var(--shadow-soft);
+      padding: 32px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .shell::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(138,92,255,.12) 0, transparent 55%),
+        radial-gradient(circle at 90% 0%, rgba(122,162,255,.1) 0, transparent 55%),
+        radial-gradient(circle at 50% 120%, rgba(122,162,255,.12) 0, transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    .shell-inner {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .nav-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+    
+    .logo-text {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text-main);
+    }
+    
+    .back-link {
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .hero {
+      margin-bottom: 32px;
+    }
+    
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 0 0, rgba(122,162,255,.15), transparent 55%);
+      border: 1px solid rgba(122,162,255,.4);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    
+    h1 {
+      font-size: clamp(32px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+    
+    h1 span { color: var(--accent); }
+    
+    .lead {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 65ch;
+      margin: 0 0 24px;
+    }
+    
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 160ms ease;
+      white-space: nowrap;
+    }
+    
+    .btn-primary {
+      background: radial-gradient(circle at 0 0, var(--accent), #6ea6ff);
+      color: #0b1120;
+      box-shadow: 0 18px 45px rgba(122,162,255, 0.35);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 60px rgba(122,162,255, 0.5);
+    }
+    
+    .btn-ghost {
+      background: rgba(15, 23, 42, 0.94);
+      color: var(--text-main);
+      border-color: rgba(148, 163, 184, 0.6);
+    }
+    
+    .btn-ghost:hover {
+      background: rgba(15, 23, 42, 0.98);
+      border-color: rgba(226, 232, 240, 0.9);
+    }
+    
+    .section {
+      margin-top: 32px;
+      border-radius: var(--radius-xl);
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid var(--border-subtle);
+      padding: 24px 20px;
+    }
+    
+    .section-header {
+      margin-bottom: 20px;
+    }
+    
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    
+    .section-title {
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    
+    h2, h3, h4 {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+    
+    .section p, .section li {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+    
+    .section p strong, .section li strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+    
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    .card {
+      border-radius: 18px;
+      background: radial-gradient(circle at 0 0, rgba(122,162,255,.08), transparent 55%),
+                  rgba(15, 23, 42, 0.95);
+      border: 1px solid var(--border-subtle);
+      padding: 20px 18px;
+      height: 100%;
+    }
+    
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    
+    .card p {
+      margin: 8px 0;
+    }
+    
+    .card ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-main);
+      font-size: 13px;
+      margin-top: 12px;
+    }
+    
+    .ok { color: #34d399; font-weight: 700; }
+    
+    .footer-bar {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(148, 163, 184, 0.45);
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+    
+    .social-links a {
+      color: var(--text-muted);
+      transition: color .2s, transform .2s;
+    }
+    
+    .social-links a:hover {
+      color: var(--text-main);
+      transform: translateY(-2px);
+    }
+    
+    @media (max-width: 900px) {
+      .shell {
+        padding: 22px 16px;
+        border-radius: 0;
+      }
+      
+      .page {
+        padding: 0 0 28px;
+      }
+      
+      .cta-row {
+        flex-direction: column;
+      }
+      
+      .btn-primary,
+      .btn-ghost {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="shell">
+      <div class="shell-inner">
+        
+        <!-- Navigation -->
+        <nav class="nav-top">
+          <div class="logo">
+            <img src="logo.png" alt="NCNI Logo">
+            <span class="logo-text">NCNI</span>
+          </div>
+          <a href="index.html" class="back-link">← Powrót do głównej</a>
+        </nav>
+        
+        <!-- Hero -->
+        <header class="hero">
+          <div class="eyebrow">Neuroróżnorodność</div>
+          <h1>ADHD — regulacja uwagi <span>i impulsów</span></h1>
+          <p class="lead">
+            Pracujemy z ADHD poprzez mierzalną regulację napięcia i uwagi: <strong>VR</strong> (sceny spokojne, symulacje zadań),
+            <strong>biofeedback EEG/HRV</strong>, trening oddechowy i higienę bodców. Uczymy prostych rytuałów pracy głębokiej, które da się wdrożyć w codzienność w domu, szkole i zespole.
+          </p>
+          <div class="cta-row">
+            <a href="tel:+48600608333" class="btn-primary">Zadzwoń: +48 600 608 333</a>
+            <a href="mailto:kontakt@ncni.pl" class="btn-ghost">kontakt@ncni.pl</a>
+          </div>
+        </header>
+        
+        <!-- How We Work with ADHD -->
+        <section class="section">
+          <div class="section-header">
+            <div class="section-kicker">Metodyka</div>
+            <h2 class="section-title">Jak pracujemy z ADHD</h2>
+          </div>
+          
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Protokół 5-fazowy</h3>
+              <ul>
+                <li><strong>Diagnoza funkcjonalna</strong> — wywiad + testy uwagi/impulsów; cele i „sytuacje krytyczne”</li>
+                <li><strong>Protokół VR</strong> — sceny redukujące pobudzenie + scenariusze zadań z kontrolą bodców</li>
+                <li><strong>EEG/HRV biofeedback</strong> — autoregulacja (oddech, rytm serca, fale uwagi)</li>
+                <li><strong>Rytuały dnia</strong> — 3–5 mikro-nawyków: start pracy, przerwa sensoryczna, domknięcie</li>
+                <li><strong>Transfer do życia</strong> — checklisty, timery, modyfikacja środowiska i komunikacji</li>
+              </ul>
+            </div>
+            
+            <div class="card">
+              <h3>Dla kogo i efekty</h3>
+              <p style="margin-bottom:12px"><strong>Grupa docelowa:</strong> Dzieci 8+, młodzież, dorośli; także zespoły w firmach (standardy Focus & Flow).</p>
+              <h4 style="font-size:1rem; margin:16px 0 8px">Efekty, które mierzymy:</h4>
+              <ul>
+                <li>Czas utrzymania uwagi / liczba przerw przerywających</li>
+                <li>HRV (regulacja pobudzenia), subiektywne VAS stresu</li>
+                <li>Spadek prokrastynacji / chaosu zadaniowego</li>
+              </ul>
+              <div class="badge"><span class="ok">●</span> Postęp co 4–6 sesji (mini-raport)</div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Program Details -->
+        <section class="section">
+          <div class="section-header">
+            <div class="section-kicker">Struktura programu</div>
+            <h2 class="section-title">Przebieg programu</h2>
+          </div>
+          
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Fazy terapii</h3>
+              <ol style="margin:8px 0; padding-left:22px">
+                <li><strong>Konsultacja startowa</strong> (60–75 min): cele, mapa bodców, testy krótkie</li>
+                <li><strong>Sesje terapeutyczne</strong> (50–60 min): VR + biofeedback + protokoły oddechu</li>
+                <li><strong>Domowe mikronawyki</strong> (5–10 min/dzień): lista „low-effort, high-impact”</li>
+                <li><strong>Przegląd i adaptacja</strong> co 4–6 spotkań; raport i rekomendacje</li>
+              </ol>
+            </div>
+            
+            <div class="card">
+              <h3>Organizacja & lokalizacja</h3>
+              <p><strong>NCNI</strong> — Naukowe Centrum Neuroinnowacji<br>
+              ul. Żeromskiego 60/5a, 50-312 Wrocław</p>
+              <div style="display:flex; gap:10px; margin-top:12px; flex-wrap:wrap">
+                <div class="badge">📞 +48 600 608 333</div>
+                <div class="badge">✉️ kontakt@ncni.pl</div>
+              </div>
+              <p style="font-size:13px; color:var(--text-muted); margin-top:12px">Sesje stacjonarnie i wybrane elementy zdalnie (konsultacje, materiały).</p>
+            </div>
+          </div>
+        </section>
+        
+        <!-- FAQ -->
+        <section class="section">
+          <div class="section-header">
+            <div class="section-kicker">FAQ</div>
+            <h2 class="section-title">Najczęstsze pytania</h2>
+          </div>
+          
+          <div class="card">
+            <h4 style="margin:16px 0 8px">Czy VR i biofeedback są bezpieczne?</h4>
+            <p>Tak — korzystamy z protokołów o niskiej intensywności bodców i monitorujemy reakcje. Dobór scen jest indywidualny.</p>
+            
+            <h4 style="margin:16px 0 8px">Ile sesji to sensowny start?</h4>
+            <p>Rekomendujemy <strong>8–12 sesji</strong> z przeglądem po 4–6 spotkaniach. To pozwala ocenić transfer do codzienności.</p>
+            
+            <h4 style="margin:16px 0 8px">Czy to zastępuje leczenie?</h4>
+            <p>Nie. To wsparcie niefarmakologiczne i trening samoregulacji, które może działać komplementarnie z innymi formami terapii.</p>
+          </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer-bar">
+          <div class="social-links">
+            <a href="https://x.com/Neuroinnowacje" target="_blank" rel="noopener">X</a>
+            <a href="https://youtube.com/@Neuroinnowacje" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://neuroinnowacje.pl" target="_blank" rel="noopener">neuroinnowacje.pl</a>
+          </div>
+          © <span id="year"></span> NCNI. Wszelkie prawa zastrzeżone.<br>
+          <span style="opacity: 0.7;">Designed & built by Karol Kiszło</span>
+        </footer>
+        
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
