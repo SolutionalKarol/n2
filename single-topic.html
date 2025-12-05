@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <!-- SEO Meta Tags -->
+  <title>[TOPIC] — NCNI | Naukowe Centrum Neuroinnowacji</title>
+  <meta name="description" content="[OPIS STRONY]" />
+  <link rel="canonical" href="https://ncni.pl/[FILENAME].html" />
+  <meta name="robots" content="index,follow" />
+  
+  <!-- Favicons -->
+  <link rel="icon" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  
+  <!-- Open Graph -->
+  <meta name="theme-color" content="#0b1120" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="[TOPIC] — NCNI" />
+  <meta property="og:description" content="[OPIS STRONY]" />
+  <meta property="og:url" content="https://ncni.pl/[FILENAME].html" />
+  <meta property="og:image" content="https://ncni.pl/og-image.jpg" />
+  <meta property="og:site_name" content="Naukowe Centrum Neuroinnowacji (NCNI)" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "[TOPIC] — NCNI",
+    "author": { "@type": "Organization", "name": "Naukowe Centrum Neuroinnowacji (NCNI)" },
+    "publisher": { "@type": "Organization", "name": "NCNI", "url": "https://ncni.pl" },
+    "datePublished": "[DATE]",
+    "dateModified": "[DATE]",
+    "mainEntityOfPage": {"@type":"WebPage","@id":"https://ncni.pl/[FILENAME].html"}
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-main: #0A0F1F;
+      --bg-section: #101727;
+      --bg-card: rgba(22,29,47,.6);
+      --accent: #7aa2ff;
+      --accent-soft: rgba(122,162,255,.18);
+      --gold: #facc15;
+      --text-main: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border-subtle: rgba(255,255,255,.1);
+      --shadow-soft: 0 10px 30px rgba(0,0,0,.2);
+      --radius-xl: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-main);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { opacity: 0.9; }
+    
+    .page {
+      min-height: 100vh;
+      padding: 32px 16px 48px;
+    }
+    
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.98));
+      border-radius: 32px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      box-shadow: var(--shadow-soft);
+      padding: 32px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .shell::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(138,92,255,.12) 0, transparent 55%),
+        radial-gradient(circle at 90% 0%, rgba(122,162,255,.1) 0, transparent 55%),
+        radial-gradient(circle at 50% 120%, rgba(122,162,255,.12) 0, transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    .shell-inner {
+      position: relative;
+      z-index: 1;
+    }
+    
+    /* Navigation */
+    .nav-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+    
+    .logo-text {
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text-main);
+    }
+    
+    .back-link {
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    /* Hero Section */
+    .hero {
+      margin-bottom: 32px;
+    }
+    
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 0 0, rgba(122,162,255,.15), transparent 55%);
+      border: 1px solid rgba(122,162,255,.4);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+    
+    h1 {
+      font-size: clamp(32px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+    
+    h1 span { color: var(--accent); }
+    
+    .lead {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 65ch;
+      margin: 0 0 24px;
+    }
+    
+    /* CTA Buttons */
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 160ms ease;
+      white-space: nowrap;
+    }
+    
+    .btn-primary {
+      background: radial-gradient(circle at 0 0, var(--accent), #6ea6ff);
+      color: #0b1120;
+      box-shadow: 0 18px 45px rgba(122,162,255, 0.35);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 22px 60px rgba(122,162,255, 0.5);
+    }
+    
+    .btn-ghost {
+      background: rgba(15, 23, 42, 0.94);
+      color: var(--text-main);
+      border-color: rgba(148, 163, 184, 0.6);
+    }
+    
+    .btn-ghost:hover {
+      background: rgba(15, 23, 42, 0.98);
+      border-color: rgba(226, 232, 240, 0.9);
+    }
+    
+    /* Sections */
+    .section {
+      margin-top: 32px;
+      border-radius: var(--radius-xl);
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid var(--border-subtle);
+      padding: 24px 20px;
+    }
+    
+    .section-header {
+      margin-bottom: 20px;
+    }
+    
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    
+    .section-title {
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+    
+    h2, h3, h4 {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+    
+    .section p, .section li {
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+    
+    .section p strong, .section li strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+    
+    /* Grid System */
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    /* Cards */
+    .card {
+      border-radius: 18px;
+      background: radial-gradient(circle at 0 0, rgba(122,162,255,.08), transparent 55%),
+                  rgba(15, 23, 42, 0.95);
+      border: 1px solid var(--border-subtle);
+      padding: 20px 18px;
+      height: 100%;
+    }
+    
+    .card h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    
+    .card p {
+      margin: 8px 0;
+    }
+    
+    .card ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    
+    /* Footer */
+    .footer-bar {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(148, 163, 184, 0.45);
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+    
+    .social-links a {
+      color: var(--text-muted);
+      transition: color .2s, transform .2s;
+    }
+    
+    .social-links a:hover {
+      color: var(--text-main);
+      transform: translateY(-2px);
+    }
+    
+    /* Responsive */
+    @media (max-width: 900px) {
+      .shell {
+        padding: 22px 16px;
+        border-radius: 0;
+      }
+      
+      .page {
+        padding: 0 0 28px;
+      }
+      
+      .cta-row {
+        flex-direction: column;
+      }
+      
+      .btn-primary,
+      .btn-ghost {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="shell">
+      <div class="shell-inner">
+        
+        <!-- Navigation -->
+        <nav class="nav-top">
+          <div class="logo">
+            <img src="logo.png" alt="NCNI Logo">
+            <span class="logo-text">NCNI</span>
+          </div>
+          <a href="index.html" class="back-link">← Powrót do głównej</a>
+        </nav>
+        
+        <!-- Hero -->
+        <header class="hero">
+          <div class="eyebrow">[KATEGORIA]</div>
+          <h1>[TYTUŁ GŁÓWNY] <span>[AKCENT]</span></h1>
+          <p class="lead">[WPROWADZENIE / LEAD]</p>
+          <div class="cta-row">
+            <a href="tel:+48600608333" class="btn-primary">Zadzwoń: +48 600 608 333</a>
+            <a href="mailto:kontakt@ncni.pl" class="btn-ghost">kontakt@ncni.pl</a>
+          </div>
+        </header>
+        
+        <!-- Main Content Section -->
+        <section class="section">
+          <div class="section-header">
+            <div class="section-kicker">[SEKCJA KICKER]</div>
+            <h2 class="section-title">[TYTUŁ SEKCJI]</h2>
+          </div>
+          
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>[Tytuł karty 1]</h3>
+              <p>[Treść karty 1]</p>
+              <ul>
+                <li><strong>Punkt 1:</strong> opis</li>
+                <li><strong>Punkt 2:</strong> opis</li>
+              </ul>
+            </div>
+            
+            <div class="card">
+              <h3>[Tytuł karty 2]</h3>
+              <p>[Treść karty 2]</p>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer-bar">
+          <div class="social-links">
+            <a href="https://x.com/Neuroinnowacje" target="_blank" rel="noopener">X</a>
+            <a href="https://youtube.com/@Neuroinnowacje" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://neuroinnowacje.pl" target="_blank" rel="noopener">neuroinnowacje.pl</a>
+          </div>
+          © <span id="year"></span> NCNI. Wszelkie prawa zastrzeżone.<br>
+          <span style="opacity: 0.7;">Designed & built by Karol Kiszło</span>
+        </footer>
+        
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
